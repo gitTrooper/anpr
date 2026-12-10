@@ -1,0 +1,12 @@
+paddlepaddle-gpu>=2.5.0
+paddleocr>=2.6.0
+opencv-python>=4.7.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# Optional: Better memory management and performance
+psutil>=5.8.0
+gpustat>=1.0.0
+
+# Optional: For CUDA memory monitoring
+py3nvml>=0.2.7
