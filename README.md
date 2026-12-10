@@ -4,11 +4,13 @@
 
 **Computer vision proof of work | Indian vehicle plate recognition**
 
+<img src="output/pred_BR02GC7634.jpg" alt="ANPR prediction output showing the exact plate match BR02GC7634" width="720">
+
 <img src="output/pred_UP33CF3010.png" alt="ANPR prediction output showing the exact plate match UP33CF3010" width="720">
 
-### Showcase result: 100% exact match (1 of 1 image)
+### Showcase result: 100% exact match (2 of 2 images)
 
-*This is the result for this single displayed sample only, not an overall model accuracy metric.*
+*Both displayed samples are exact matches. This 2-image showcase is illustrative, not an overall model accuracy metric.*
 
 </div>
 
@@ -32,9 +34,9 @@ The included plot shows training and validation loss and accuracy from a 100-epo
 	<img src="models/training_history.png" alt="Training and validation loss and character-level accuracy over 100 epochs" width="900">
 </p>
 
-## Showcase Prediction
+## Showcase Predictions
 
-The image above shows the expected plate `UP33CF3010` and the matching model prediction. It is included as a visual example of the workflow, not as evidence of generalization or a test-set score. The displayed confidence is produced by the inference pipeline and should not be treated as a calibrated probability.
+The images above show matching predictions for `BR02GC7634` and `UP33CF3010`. They illustrate the workflow, not model generalization or a test-set score. The displayed confidence values are produced by the inference pipeline and should not be treated as calibrated probabilities.
 
 ## What's Included
 
